@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Musicaly - Live API",
+      "request": "launch",
+      "type": "dart",
+      "toolArgs": [
+        "--dart-define=MUSICALY_AUDIO_API_BASE=https://api.fatihuesmedia.com.tr"
+      ]
+    }
+  ]
+}

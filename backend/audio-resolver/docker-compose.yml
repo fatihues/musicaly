@@ -1,0 +1,10 @@
+services:
+  musicaly-audio-resolver:
+    build: .
+    container_name: musicaly-audio-resolver
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    environment:
+      PORT: "8787"
+      YT_DLP_PATH: "/opt/yt-dlp/bin/yt-dlp"
